@@ -1,0 +1,14 @@
+site_name: AI Room Design Lab
+site_url: https://airoomdesignlab.readthedocs.io/
+site_description: AI interior design from your photo, first preview free.
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
+
+
+
+
+
+
+
